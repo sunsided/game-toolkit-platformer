@@ -46,10 +46,10 @@ default = ["toolkit"]
 toolkit = ["dep:game-toolkit"]
 
 [dependencies]
-game-toolkit = { version = "0.10", optional = true }
+game-toolkit = { version = "0.13", optional = true }
 
 [dev-dependencies]
-game-toolkit = "0.10"
+game-toolkit = "0.13"
 
 [[example]]
 name = "minimal"
