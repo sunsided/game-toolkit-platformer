@@ -10,7 +10,7 @@ publish = false
 
 [dependencies]
 game-toolkit-platformer = { path = ".." }
-game-toolkit = "0.10"
+game-toolkit = "0.13"
 log = "0.4"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
